@@ -13,6 +13,10 @@ epoch = 3.1
 path = 'contracts/member-reputation.clar'
 clarity_version = 3
 epoch = 3.1
+[contracts.donor-impact-tracker]
+path = 'contracts/donor-impact-tracker.clar'
+clarity_version = 3
+epoch = 3.1
 [repl.analysis]
 passes = ['check_checker']
 
